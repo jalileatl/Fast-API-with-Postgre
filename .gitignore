@@ -1,0 +1,35 @@
+
+cat > .gitignore <<EOL
+# Virtual environment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Build and dist
+dist/
+build/
+*.egg-info/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Alembic migrations cache
+alembic/versions/__pycache__/
+EOL
+
+
+
